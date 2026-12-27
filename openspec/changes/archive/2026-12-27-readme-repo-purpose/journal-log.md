@@ -1,0 +1,7 @@
+- 2026-12-27 02:15Z proposal 050a634: one line under README title: "A small Node.js repository of simple JavaScript functions used to trial the change agent." skip_specs true; strict validate ok.
+- 2026-12-27 02:09Z created
+- 2026-12-27 02:38Z inbox go-readme-repo-purpose-20261227T021120Z-40ce started: readme-repo-purpose
+- 2026-12-27 02:38Z approved at 050a634
+- 2026-12-27 02:38Z inbox go-readme-repo-purpose-20261227T021120Z-40ce applied: go readme-repo-purpose 050a634
+- 2026-12-27 02:40Z Slice 1 green a58132a: exact line, diff check and 51 npm tests passed. Assumption: reused proposal commit's non-personal git identity.
+- 2026-12-27 02:42Z Review: independent standards and spec reviews found no issues; exact README sentence and placement verified by grep and diff; no other product files changed. Strict OpenSpec validation and all 51 tests passed.
