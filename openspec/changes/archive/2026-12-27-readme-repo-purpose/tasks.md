@@ -10,5 +10,5 @@ Delivers: one short line under the README title saying what the repository is fo
 
 ## 2. Review and ship
 
-- [ ] 2.1 Review the diff against the proposal; confirm only the README changed.
+- [x] 2.1 Review the diff against the proposal; confirm only the README changed.
 - [ ] 2.2 Validate: `env -u GITHUB_TOKEN -u GH_TOKEN openspec validate readme-repo-purpose --strict`; archive the change; open the PR.
