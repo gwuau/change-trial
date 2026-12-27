@@ -5,8 +5,8 @@
 Blocked by: none
 Delivers: one short line under the README title saying what the repository is for.
 
-- [ ] 1.1 Add the line under the title in README.md.
-- [ ] 1.2 Verify: `grep -Fx "A small Node.js repository of simple JavaScript functions used to trial the change agent." README.md`, `git diff --check` and `env -u GITHUB_TOKEN -u GH_TOKEN npm test`.
+- [x] 1.1 Add the line under the title in README.md.
+- [x] 1.2 Verify: `grep -Fx "A small Node.js repository of simple JavaScript functions used to trial the change agent." README.md`, `git diff --check` and `env -u GITHUB_TOKEN -u GH_TOKEN npm test`.
 
 ## 2. Review and ship
 
